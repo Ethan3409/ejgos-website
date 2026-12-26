@@ -619,7 +619,7 @@
           <div class="how-step">
             <div class="how-num">3</div>
             <h3>Device Installation</h3>
-            <p>We install all smart devices after drywall and paint. That covers thermostats, switches and cameras. How locks are fitted is agreed with you in the quote.</p>
+            <p>We install all smart devices after drywall and paint. That covers thermostats, switches and cameras. We supply smart locks and connect them, and a licensed locksmith you hire fits them.</p>
           </div>
           <div class="how-step">
             <div class="how-num">4</div>
@@ -638,7 +638,7 @@
     <section class="packages-section">
       <div class="section-eyebrow">Builder Packages</div>
       <h2 class="section-title">Right-Sized for Every Build</h2>
-      <p class="section-sub">Builder pricing is quoted per project, per home. Every package with cameras includes a recorder with its own storage. Cameras are wired to the recorder, recordings stay in the home, and we turn off the recorder's cloud features.</p>
+      <p class="section-sub">Builder pricing is quoted per project, per home. Every package with cameras includes a recorder with its own storage. Cameras are wired to the recorder, recordings stay in the home, and we turn off the recorder's cloud features. As a guide, 6 switches, a thermostat, 2 wired cameras and the recorder come to <span data-after="$3,377 a home before GST">$3,199 a home before GST until March 31, 2027, and $3,377 from April 1</span>. A smart lock adds $235. Your own licensed locksmith fits the locks.</p>
 
       <div class="pkg-grid">
         <div class="pkg-card">
@@ -648,8 +648,8 @@
           <div class="pkg-features">
             <div class="pkg-feature">Honeywell T6 Pro Z-Wave thermostat</div>
             <div class="pkg-feature">6 smart switches</div>
-            <div class="pkg-feature">2 exterior cameras</div>
-            <div class="pkg-feature">Weiser Z-Wave keypad front door lock</div>
+            <div class="pkg-feature">2 wired exterior cameras</div>
+            <div class="pkg-feature">Weiser keypad front door lock, supplied and connected</div>
             <div class="pkg-feature">iPhone app</div>
             <div class="pkg-feature">Good Morning / Away scenes</div>
           </div>
@@ -665,7 +665,7 @@
             <div class="pkg-feature">Honeywell T6 Pro Z-Wave thermostat</div>
             <div class="pkg-feature">Full home smart lighting</div>
             <div class="pkg-feature">4 cameras</div>
-            <div class="pkg-feature">Weiser Z-Wave keypad front door lock</div>
+            <div class="pkg-feature">Weiser keypad front door lock, supplied and connected</div>
             <div class="pkg-feature">Garage door control (open, close and status)</div>
             <div class="pkg-feature">"Hey Skip" voice control, running on the hub</div>
             <div class="pkg-feature">Scenes + automations</div>
@@ -681,7 +681,7 @@
             <div class="pkg-feature">Thermostat per zone (Honeywell T6 Pro)</div>
             <div class="pkg-feature">Complete smart lighting (all rooms)</div>
             <div class="pkg-feature">6+ camera coverage</div>
-            <div class="pkg-feature">Smart locks + garage door control</div>
+            <div class="pkg-feature">Smart locks, supplied and connected, and garage door control</div>
             <div class="pkg-feature">Energy monitoring on smart plugs that support it</div>
             <div class="pkg-feature">UPS battery backup for the hub</div>
           </div>
@@ -834,5 +834,6 @@
       btn.innerHTML = 'Send Builder Inquiry';
     });
   </script>
+<script>if (Date.now() >= Date.UTC(2027, 3, 1, 6)) document.querySelectorAll('[data-after]').forEach(function (e) { e.textContent = e.getAttribute('data-after'); });</script>
 </body>
 </html>
