@@ -1052,7 +1052,7 @@
       <div class="hero-inner">
         
         <h1>Build and price your system</h1>
-        <p>Pick your devices and watch the total add up, before GST. Some <a href="/pricing#plans" style="color:#c9a6ff">plans</a> cost less than the same devices picked one by one. We confirm the final quote after a free consultation.</p>
+        <p>Pick your devices and watch the total add up, before GST. Each of our <a href="/pricing#plans" style="color:#c9a6ff">plans</a> costs less than the same devices picked one by one. We confirm the final quote after a free consultation.</p>
         <div class="progress-bar-wrap" style="margin-top: 40px;">
           <div class="progress-steps" id="progressSteps">
             <button type="button" class="prog-step active" data-step="1" onclick="goToStep(1)"><span class="prog-dot">1</span><span class="prog-label">Thermostat</span></button>
@@ -1078,7 +1078,7 @@
           <div class="essentials-content">
             <div class="essentials-header">
               <h3>✓ Included with every install</h3>
-              <p>The <span data-after="$1,099">$1,000</span> base package</p>
+              <p>The <span data-after="$1,499">$1,349</span> base package</p>
             </div>
             <div class="essentials-grid">
               <div class="essential-item">
@@ -1116,7 +1116,7 @@
             </div>
             <p style="margin: 16px 0 0; color: #c9bbdf; font-size: 15px; line-height: 1.6;">Why the switches? A hub needs something to control. Three switches make it useful from the first day, so they go in with every system.</p>
             <div class="essentials-footer">
-              <span class="essentials-price">Base Package: <strong><span data-after="$1,099">$1,000, launch price until March 31, 2027. $1,099 from April 1.</span></strong></span>
+              <span class="essentials-price">Base Package: <strong><span data-after="$1,499">$1,349, launch price until March 31, 2027. $1,499 from April 1.</span></strong></span>
               <span class="essentials-note">Customize below to add optional upgrades</span>
             </div>
           </div>
@@ -1131,7 +1131,7 @@
 
           <div class="device-picker" id="thermostatPicker">
 
-            <div class="device-card" data-id="thermo-t6pro" onclick="selectDevice('thermostat', 'thermo-t6pro', 265, this)">
+            <div class="device-card" data-id="thermo-t6pro" onclick="selectDevice('thermostat', 'thermo-t6pro', THERMO_PRICE, this)">
               <div class="card-visual">
                 <svg viewBox="0 0 96 128" xmlns="http://www.w3.org/2000/svg">
                   <rect x="6" y="6" width="84" height="116" rx="8" fill="#1a1a2e" stroke="#6b21a8" stroke-width="2"/>
@@ -1158,7 +1158,7 @@
                 <span class="spec-chip">Humidity</span>
                 <span class="spec-chip">24V wired</span>
               </div>
-              <div class="card-price"><span data-after="$289/each">$265/each, launch price until March 31, 2027. $289 from April 1.</span></div>
+              <div class="card-price"><span data-after="$349/each">$329/each until March 31, 2027, $349 from April 1</span></div>
               <div class="qty-row">
                 <button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustQty('thermo-t6pro', -1)">−</button>
                 <div class="qty-val" aria-live="polite" id="qty-thermo-t6pro">0</div>
@@ -1189,11 +1189,11 @@
             Each camera price includes the camera, wiring, and professional install.
           </p>
           <p style="color:#c9bbdf; font-size: 15px; margin: 0 auto 24px; max-width: 640px; text-align:center; line-height:1.6;">
-            <strong style="color:#c9bbdf;">Every camera install needs a recorder with its own storage drive.</strong> Both are added to your estimate when you pick a camera: a 16 channel PoE recorder ($749) and a surveillance drive in the size you choose. We turn off the recorder's cloud features. See the <a href="/pricing#camera-storage" style="color:#a78bfa;">full storage table</a>.
+            <strong style="color:#c9bbdf;">Every camera install needs a recorder with its own storage drive.</strong> Both are added to your estimate when you pick a camera: a 16 channel PoE recorder ($749) and a surveillance drive in the size you choose. We turn off the recorder's cloud features. In a power cut the cameras stop until the power is back, unless the recorder has its own battery backup. See the <a href="/pricing#camera-storage" style="color:#a78bfa;">full storage table</a>.
           </p>
 
           <div class="camera-grid">
-            <div class="cam-card" data-id="cam-outdoor" onclick="selectCam('cam-outdoor', 345, this)">
+            <div class="cam-card" data-id="cam-outdoor" onclick="selectCam('cam-outdoor', CAM4K_PRICE, this)">
               <span class="cam-icon">
                 <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" fill="none">
                   <rect x="20" y="82" width="56" height="6" rx="3" fill="#1a1a2e" stroke="#a855f7" stroke-width="2"/>
@@ -1220,7 +1220,7 @@
                 <span class="spec-chip">Colour night vision</span>
                 <span class="spec-chip">Person + vehicle AI</span>
               </div>
-              <div class="card-price" style="display:inline-block;margin-top:10px">$345/each</div>
+              <div class="card-price" style="display:inline-block;margin-top:10px"><span data-after="$365/each">$345/each until March 31, 2027, $365 from April 1</span></div>
               <div class="cam-qty">
                 <button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustCamQty('cam-outdoor', -1)">−</button>
                 <div class="qty-val" aria-live="polite" id="qty-cam-outdoor">0</div>
@@ -1228,7 +1228,7 @@
               </div>
             </div>
 
-            <div class="cam-card" data-id="cam-outdoor-5" onclick="selectCam('cam-outdoor-5', 299, this)">
+            <div class="cam-card" data-id="cam-outdoor-5" onclick="selectCam('cam-outdoor-5', CAM5_PRICE, this)">
               <span class="cam-icon">
                 <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" fill="none">
                   <rect x="20" y="82" width="56" height="6" rx="3" fill="#1a1a2e" stroke="#a855f7" stroke-width="2"/>
@@ -1255,7 +1255,7 @@
                 <span class="spec-chip">Colour night vision</span>
                 <span class="spec-chip">Person + vehicle AI</span>
               </div>
-              <div class="card-price" style="display:inline-block;margin-top:10px">$299/each</div>
+              <div class="card-price" style="display:inline-block;margin-top:10px"><span data-after="$319/each">$299/each until March 31, 2027, $319 from April 1</span></div>
               <div class="cam-qty">
                 <button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustCamQty('cam-outdoor-5', -1)">−</button>
                 <div class="qty-val" aria-live="polite" id="qty-cam-outdoor-5">0</div>
@@ -1389,8 +1389,8 @@
               <div class="option-info">
                 <h4>Zooz Regular Switch</h4>
                 <p>Standard on/off in-wall switch. Instant status, double-tap scenes. Needs a neutral wire in the switch box. We check at the consultation.</p>
-                <span class="opt-price">$75/each</span>
-              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-switch', 'Zooz Regular Switch', 75, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-switch">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-switch', 'Zooz Regular Switch', 75, 1)">+</button></div></div></div>
+                <span class="opt-price"><span data-after="$109/each">$95/each until March 31, 2027, $109 from April 1</span></span>
+              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-switch', 'Zooz Regular Switch', SWITCH_PRICE, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-switch">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-switch', 'Zooz Regular Switch', SWITCH_PRICE, 1)">+</button></div></div></div>
             <div class="option-item" data-id="zooz-dimmer">
               <div class="option-icon"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none">
   <rect x="10" y="4" width="24" height="36" rx="3" fill="#1a1a2e" stroke="#a855f7" stroke-width="2"/>
@@ -1403,8 +1403,8 @@
               <div class="option-info">
                 <h4>Zooz Dimmer Switch</h4>
                 <p>In-wall dimmer with ramp control, scene triggers on double/triple tap. Works with LED, CFL, incandescent.</p>
-                <span class="opt-price">$87/each</span>
-              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-dimmer', 'Zooz Dimmer Switch', 87, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-dimmer">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-dimmer', 'Zooz Dimmer Switch', 87, 1)">+</button></div></div></div>
+                <span class="opt-price"><span data-after="$115/each">$99/each until March 31, 2027, $115 from April 1</span></span>
+              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-dimmer', 'Zooz Dimmer Switch', DIMMER_PRICE, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-dimmer">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-dimmer', 'Zooz Dimmer Switch', DIMMER_PRICE, 1)">+</button></div></div></div>
             <div class="option-item" data-id="zooz-plug">
               <div class="option-icon"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none">
   <rect x="10" y="6" width="24" height="32" rx="4" fill="#1a1a2e" stroke="#a855f7" stroke-width="2"/>
@@ -1430,8 +1430,8 @@
               <div class="option-info">
                 <h4>Zooz 4-Button Switch</h4>
                 <p>Four programmable scene buttons in a single wallplate. Ideal for entryway, master bedroom, kitchen.</p>
-                <span class="opt-price">$90/each</span>
-              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-4btn-switch', 'Zooz 4-Button Switch', 90, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-4btn-switch">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-4btn-switch', 'Zooz 4-Button Switch', 90, 1)">+</button></div></div></div>
+                <span class="opt-price"><span data-after="$119/each">$105/each until March 31, 2027, $119 from April 1</span></span>
+              <div class="opt-qty" onclick="event.stopPropagation()"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-4btn-switch', 'Zooz 4-Button Switch', KEYPAD_PRICE, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-zooz-4btn-switch">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustOptionQty('lighting', 'zooz-4btn-switch', 'Zooz 4-Button Switch', KEYPAD_PRICE, 1)">+</button></div></div></div>
             <div class="option-item" data-id="zooz-4btn-remote">
               <div class="option-icon"><svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none">
   <rect x="12" y="6" width="20" height="32" rx="4" fill="#1a1a2e" stroke="#a855f7" stroke-width="2"/>
@@ -1576,10 +1576,10 @@
                 <div class="addon-info">
                   <h4>Ceiling Fan Controller</h4>
                   <p>In-wall Z-Wave 4-speed fan switch. Replaces standard pull chain wiring.</p>
-                  <span class="opt-price">$135/each</span>
+                  <span class="opt-price"><span data-after="$179/each">$169/each until March 31, 2027, $179 from April 1</span></span>
                 </div>
               </div>
-              <div class="opt-qty" onclick="event.stopPropagation()" style="margin-top:0;flex-shrink:0"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('fan-controller', 'Ceiling Fan Controller', 135, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-fan-controller">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('fan-controller', 'Ceiling Fan Controller', 135, 1)">+</button></div>
+              <div class="opt-qty" onclick="event.stopPropagation()" style="margin-top:0;flex-shrink:0"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('fan-controller', 'Ceiling Fan Controller', FAN_PRICE, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-fan-controller">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('fan-controller', 'Ceiling Fan Controller', FAN_PRICE, 1)">+</button></div>
               </div>
 
             <div class="addon-item" data-id="video-doorbell">
@@ -1621,7 +1621,7 @@
                 <div class="addon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="16" height="8" rx="1"/><line x1="20" y1="11" x2="20" y2="13"/><rect x="5" y="10" width="10" height="4" rx="0.5" fill="#c084fc" stroke="none"/></svg></div>
                 <div class="addon-info">
                   <h4>UPS Battery Backup for the Hub</h4>
-                  <p>Keeps the hub and your network powered through a short outage, so the system is still there and logging when the lights come back. It does not power your mains-wired switches or lights.</p>
+                  <p>Keeps the hub and your network powered through a short outage, so they are still running when the lights come back. It does not power your lights, or your cameras and their recorder. Ask us about a battery for those.</p>
                   <span class="opt-price">$399</span>
                 </div>
               </div>
@@ -1756,7 +1756,7 @@
 
         <div class="summary-line">
           <span class="summary-label">Base Install</span>
-          <span class="summary-value"><span data-after="$1,099">$1,000</span></span>
+          <span class="summary-value"><span data-after="$1,499">$1,349</span></span>
         </div>
         <div class="summary-line">
           <span class="summary-label">Hardware</span>
@@ -1766,14 +1766,14 @@
         <hr class="summary-divider">
 
         <div class="summary-total-label">Estimated total before GST</div>
-        <div class="summary-total" id="sum-total">$1,000</div>
+        <div class="summary-total" id="sum-total">$1,349</div>
         <div class="summary-line" style="margin-top:12px;">
           <span class="summary-label">GST (5%)</span>
-          <span class="summary-value" id="sum-gst">$50.00</span>
+          <span class="summary-value" id="sum-gst">$67.45</span>
         </div>
         <div class="summary-line">
           <span class="summary-label">Total with GST</span>
-          <span class="summary-value" id="sum-with-gst">$1,050.00</span>
+          <span class="summary-value" id="sum-with-gst">$1,416.45</span>
         </div>
         <div class="summary-note">One-time install cost. Final quote confirmed after consultation.</div>
 
@@ -1841,7 +1841,7 @@
 
     // Launch prices end March 31, 2027 (Calgary time). From April 1 the full prices apply by themselves.
     const LAUNCH = Date.now() < Date.UTC(2027, 3, 1, 6);
-    const THERMO_PRICE = LAUNCH ? 265 : 289;
+    const THERMO_PRICE = LAUNCH ? 329 : 349, SWITCH_PRICE = LAUNCH ? 95 : 109, DIMMER_PRICE = LAUNCH ? 99 : 115, KEYPAD_PRICE = LAUNCH ? 105 : 119, FAN_PRICE = LAUNCH ? 169 : 179, CAM4K_PRICE = LAUNCH ? 345 : 365, CAM5_PRICE = LAUNCH ? 299 : 319;
 
     // ─── State ─────────────────────────────────────────────────────────
     const state = {
@@ -1867,9 +1867,9 @@
     };
     const CAM_INFO = {
       
-      'cam-outdoor':  { name: '4K Outdoor Camera',   unitPrice: 345 },
+      'cam-outdoor':  { name: '4K Outdoor Camera',   unitPrice: CAM4K_PRICE },
       
-      'cam-outdoor-5': { name: '5 MP Outdoor Camera', unitPrice: 299 },
+      'cam-outdoor-5': { name: '5 MP Outdoor Camera', unitPrice: CAM5_PRICE },
     };
     const LOCK_INFO = {
       'weiser-lock':  { name: 'Weiser Z-Wave Smart Lock (you or your locksmith fits it)', price: 235 },
@@ -1881,7 +1881,7 @@
     // What the Base Package ships with. Priced into BASE_PRICE, never
     // added to the hardware subtotal — the summary shows it so a fresh
     // page doesn't read "Lighting: None" when 3 switches are included.
-    const BASE_PRICE = LAUNCH ? 1000 : 1099;
+    const BASE_PRICE = LAUNCH ? 1349 : 1499;
     // Priority Support is a recurring monthly plan, never a one-off cost.
     const SUPPORT_MONTHLY = 30;
 
@@ -1915,10 +1915,10 @@
     const BASE_INCLUDED_LIGHTING = '3× Zooz Z-Wave switches';
 
     const LIGHTING_INFO = {
-      'zooz-switch':      { name: 'Zooz Regular Switch',  price: 75 },
-      'zooz-dimmer':      { name: 'Zooz Dimmer Switch',   price: 87 },
+      'zooz-switch':      { name: 'Zooz Regular Switch',  price: SWITCH_PRICE },
+      'zooz-dimmer':      { name: 'Zooz Dimmer Switch',   price: DIMMER_PRICE },
       'zooz-plug':        { name: 'Zooz Smart Plug',      price: 76 },
-      'zooz-4btn-switch': { name: 'Zooz 4-Button Switch', price: 90 },
+      'zooz-4btn-switch': { name: 'Zooz 4-Button Switch', price: KEYPAD_PRICE },
       'zooz-4btn-remote': { name: 'Zooz 4-Button Remote', price: 90 },
       'zooz-remote':      { name: 'Zooz Regular Remote',  price: 78 },
     };
@@ -1931,7 +1931,7 @@
       'water-shutoff':  { name: 'Automatic Water Shutoff Actuator', price: 359 },
       'doorbell':       { name: 'Aeotec Wireless Chime & Button', price: 159 },
       'temp-humidity':  { name: 'Temp + Humidity Sensor',      price: 75 },
-      'fan-controller': { name: 'Ceiling Fan Controller',      price: 135 },
+      'fan-controller': { name: 'Ceiling Fan Controller',      price: FAN_PRICE },
       'range-extender': { name: 'Z-Wave Range Extender',       price: 85 },
     };
 
@@ -2459,7 +2459,7 @@
     // Build configuration summary for hidden field before submit
     function buildConfigText() {
       const t = state.thermostat;
-      let txt = `Base Package ($${BASE_PRICE}): EJG-OS Hub, wall tablet, ${BASE_INCLUDED_LIGHTING} installed, install + tuning\n`;
+      let txt = `Base Package ($${BASE_PRICE.toLocaleString()}): EJG-OS Hub, wall tablet, ${BASE_INCLUDED_LIGHTING} installed, install + tuning\n`;
       if (t.qty > 0) txt += `Thermostat: ${t.qty}× ${t.name}\n`;
       Object.values(state.cameras).forEach(c => txt += `Camera: ${c.qty}× ${c.name}\n`);
       const anyCams = Object.values(state.cameras).some(c => c.qty > 0);

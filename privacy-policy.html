@@ -343,7 +343,7 @@
         <ul>
           <li><strong>Stays on your hub:</strong> your devices and their history, rooms, scenes, automations, household user accounts, lock codes, Skip's household profiles and memories, camera events and any recordings the hub makes, and face data if you use face recognition. Lights, locks, thermostats, scenes and automations work with the internet unplugged.</li>
           <li><strong>Stays in your home too:</strong> Skip, the voice assistant. It runs on your hub, and nothing you say to Skip is sent to EJG or to any AI service. If you link Spotify, what you ask it to play goes to Spotify.</li>
-          <li><strong>Leaves your home:</strong> phone notifications (a plain notice through Expo, Apple, Google), remote access (EJG Secure Link, or a Cloudflare Tunnel in some homes installed earlier), the optional weather and Spotify extras if you turn them on, encrypted backup copies sent to your installer's computer, and your home's record in your installer's account (see &ldquo;Installer access&rdquo;). Each is described below.</li>
+          <li><strong>Leaves your home:</strong> phone notifications (a plain notice through Expo, Apple, Google), remote access (EJG Secure Link, or a Cloudflare Tunnel in some homes installed earlier), the optional weather and Spotify extras if you turn them on, an encrypted backup copy on your installer's computer if you have one set up, and your home's record in your installer's account (see &ldquo;Installer access&rdquo;). Each is described below.</li>
           <li><strong>Never:</strong> we do not sell your personal information, show you ads, or put analytics, advertising or tracking code in our apps or on this website.</li>
         </ul>
       </section>
@@ -471,7 +471,7 @@
           <li><strong>Home Assistant.</strong> Where we set up Home Assistant (for some plug-in devices), new installs use a local-only setup, without its weather, Google Translate voice, internet radio or alerts-feed services. On homes installed earlier, these are removed by hand; until then they may use MET Norway weather with your home's location, Home Assistant's alerts feed, Google Translate for its spoken voice and radio-browser. Home Assistant also downloads its own software packages.</li>
           <li><strong>Voice software on the hub.</strong> On new installs, the hub's wake-word software works offline and does not contact Hugging Face, and no online text-to-speech client is installed.</li>
           <li><strong>App updates.</strong> The EJG Home apps check Expo's update service for app updates, sending an install ID with the check.</li>
-          <li><strong>Software, time and updates coming in.</strong> When your hub fetches system software or the time from the internet, those services see only your hub's internet address. EJG-OS software updates are digitally signed and delivered to your hub by your installer.</li>
+          <li><strong>Software, time and updates coming in.</strong> When your hub fetches system software or the time from the internet, those services see only your hub's internet address. EJG-OS software updates are delivered to your hub by your installer.</li>
           <li><strong>Health report.</strong> Your hub reports basic health (status codes and counts, not device names) to your installer over EJG Secure Link so they can support it. Ask us and we will switch it off.</li>
         </ul>
       </section>
@@ -484,8 +484,7 @@
           security setting, and you can cancel it at any time. While access is
           on, the installer tools also show system health and logs. Your
           installer (EJG, or a partner installer we authorise) also holds a
-          maintenance key and your hub's secret, used to deliver signed
-          software updates, receive your hub's health report, and service the
+          maintenance key and your hub's secret, used to deliver software updates, receive your hub's health report, and service the
           hub on site.
         </p>
         <p>
@@ -509,8 +508,8 @@
         <h2><span class="kicker">Backups</span>Encrypted, and where the copies live.</h2>
         <p>
           Your hub makes an encrypted backup every night and keeps the most
-          recent ones on its own storage, so it can be restored if a drive
-          fails. A backup contains the hub's database (including Skip profiles
+          recent ones on its own storage. Those copies are lost if that
+          storage fails, unless you also have an off-hub copy. A backup contains the hub's database (including Skip profiles
           and any face data), device pairing data and settings. Backups are
           encrypted so they can only be opened with your hub's key or your own
           recovery key. If your installer sets it up, an off-hub copy is also
@@ -603,8 +602,8 @@
       <section>
         <h2><span class="kicker">Security and breaches</span>How we protect it, and what we do if something goes wrong.</h2>
         <p>
-          Your hub uses role-based sign-in, a firewall, encrypted backups and
-          digitally signed software updates, and remote access is encrypted in
+          Your hub uses role-based sign-in, a firewall and
+          encrypted backups, and remote access is encrypted in
           transit. If a loss of, unauthorised access to, or disclosure of
           personal information under our control creates a real risk of
           significant harm, we will notify the Office of the Information and
