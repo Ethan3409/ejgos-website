@@ -1471,7 +1471,7 @@
           <div class="step-header">
             <div class="step-eyebrow">Step 5 of 6</div>
             <h2>Add-ons</h2>
-            <p>Add what matters to you. The sensors here send alerts to you and can sound an optional siren in the house. There is no monitoring service behind them.</p>
+            <p>Add what matters to you. The sensors here send alerts to you. There is no monitoring service behind them.</p>
           </div>
 
           <div class="addons-grid">
@@ -1491,7 +1491,7 @@
                 <div class="addon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M14 8l-3 5 3 3v6"/><path d="M6 10l4-1 3 4"/><path d="M18 14l-3-4"/></svg></div>
                 <div class="addon-info">
                   <h4>Zooz Motion Sensor</h4>
-                  <p>Battery-powered. Trigger scenes, alarms, or occupancy timers.</p>
+                  <p>Battery-powered. Starts a scene, or turns lights off when a room is empty.</p>
                   <span class="opt-price">$75/each</span>
                 </div>
               </div>
@@ -1503,7 +1503,7 @@
                 <div class="addon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="1"/><circle cx="14" cy="12" r="1" fill="#c084fc"/></svg></div>
                 <div class="addon-info">
                   <h4>Zooz Door/Window Contact</h4>
-                  <p>Tells you when a door or window opens, and can trigger the alarm or an automation.</p>
+                  <p>Tells you when a door or window opens, and can start an automation.</p>
                   <span class="opt-price">$50/each</span>
                 </div>
               </div>
@@ -1532,18 +1532,6 @@
                 </div>
               </div>
               <div class="opt-qty" onclick="event.stopPropagation()" style="margin-top:0;flex-shrink:0"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('smoke-co', 'First Alert Smoke + CO Alarm', 135, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-smoke-co">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('smoke-co', 'First Alert Smoke + CO Alarm', 135, 1)">+</button></div>
-              </div>
-
-            <div class="addon-item" data-id="siren">
-              <div class="addon-left">
-                <div class="addon-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0v7l2 2H4l2-2z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
-                <div class="addon-info">
-                  <h4>Aeotec 110dB Siren</h4>
-                  <p>Loud indoor siren for alarm mode. Battery + AC options.</p>
-                  <span class="opt-price">$159/each</span>
-                </div>
-              </div>
-              <div class="opt-qty" onclick="event.stopPropagation()" style="margin-top:0;flex-shrink:0"><button type="button" aria-label="One less" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('siren', 'Aeotec 110dB Siren', 159, -1)">−</button><div class="qty-val" aria-live="polite" id="qty-siren">0</div><button type="button" aria-label="One more" class="qty-btn" onclick="event.stopPropagation(); adjustAddonQty('siren', 'Aeotec 110dB Siren', 159, 1)">+</button></div>
               </div>
 
             <div class="addon-item" data-id="water-shutoff">
@@ -1940,7 +1928,6 @@
       'door-contact':   { name: 'Zooz Door/Window Contact',    price: 50 },
       'water-leak':     { name: 'Zooz Water Leak Sensor',      price: 55 },
       'smoke-co':       { name: 'First Alert Smoke + CO',      price: 135 },
-      'siren':          { name: 'Aeotec 110dB Siren',          price: 159 },
       'water-shutoff':  { name: 'Automatic Water Shutoff Actuator', price: 359 },
       'doorbell':       { name: 'Aeotec Wireless Chime & Button', price: 159 },
       'temp-humidity':  { name: 'Temp + Humidity Sensor',      price: 75 },
