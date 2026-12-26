@@ -96,23 +96,6 @@
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .where { margin-top: 22px; color: var(--text-muted); font-size: 15px; }
 
-    .tablet { background: #17101f; border: 1px solid #3a2a50; border-radius: 26px; padding: 14px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
-    .screen { background: #0d0617; border-radius: 15px; padding: 20px; }
-    .s-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .s-top strong { font-size: 19px; color: #fff; }
-    .net { display: inline-flex; align-items: center; gap: 9px; background: none; border: 1px solid var(--border); color: #fff; border-radius: 999px; padding: 7px 14px; min-height: 44px; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
-    .net i { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; }
-    .net[aria-pressed="true"] { border-color: #f5b642; } .net[aria-pressed="true"] i { background: #f5b642; }
-    .scenes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 18px 0 12px; }
-    .scenes button { background: rgba(138,53,224,0.2); border: 1px solid transparent; color: #fff; border-radius: 9px; min-height: 44px; padding: 10px 4px; font: inherit; font-size: 14px; cursor: pointer; }
-    .scenes button[aria-pressed="true"] { background: #8a35e0; }
-    .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    .tile { text-align: left; background: rgba(255,255,255,0.05); color: #cfc2e4; border: 1px solid transparent; border-radius: 12px; padding: 14px; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 112px; transition: background-color .2s; }
-    .tile svg { margin-bottom: auto; }
-    .tile .t-name { font-size: 15px; color: #fff; font-weight: 600; margin-top: 12px; }
-    .tile .t-val { font-size: 14px; }
-    .tile.on { background: #efe3ff; color: #54307f; } .tile.on .t-name { color: #230c3d; }
-    .s-note { margin-top: 14px; font-size: 14px; color: var(--text-muted); min-height: 2.9em; }
     .caption { text-align: center; color: var(--text-muted); font-size: 14px; margin-top: 12px; }
 
     .flist { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 30px; margin-top: 40px; }
@@ -158,8 +141,6 @@
       .actions .btn { width: 100%; }
       .two, .packs, .steps { grid-template-columns: 1fr; }
       .flist { grid-template-columns: 1fr; gap: 22px; } .flist li { display: grid; grid-template-columns: 40px 1fr; } .flist h3, .flist p { grid-column: 2; } .flist svg { grid-row: 1 / 3; }
-      .tablet { padding: 9px; border-radius: 20px; } .screen { padding: 14px; }
-      .scenes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tile { min-height: 100px; }
       .last { padding: 60px 0 72px; }
     }
   </style>
@@ -194,27 +175,12 @@
           <p class="where">Installed by the owner in Calgary, Airdrie, Cochrane, Okotoks, Chestermere and Springbank.</p>
         </div>
         <div>
-          <div class="tablet" id="demo" role="group" aria-label="Example of the wall tablet">
-            <div class="screen">
-              <div class="s-top"><strong>Good evening</strong><button type="button" class="net" id="net" aria-pressed="false"><i></i><span>Unplug the internet</span></button></div>
-              <div class="scenes" id="scenes">
-                <button type="button" data-s="morning" aria-pressed="false">Good morning</button>
-                <button type="button" data-s="movie" aria-pressed="false">Movie</button>
-                <button type="button" data-s="away" aria-pressed="false">Away</button>
-                <button type="button" data-s="sleep" aria-pressed="false">Sleep</button>
-              </div>
-              <div class="tiles">
-                <button type="button" class="tile on" data-k="living" data-on="On, 80%" data-off="Off" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.2.8 2.4h6c0-1.2.2-1.8.8-2.4A6 6 0 0 0 12 3z"/></svg><span class="t-name">Living room</span><span class="t-val">On, 80%</span></button>
-                <button type="button" class="tile" data-k="kitchen" data-on="On" data-off="Off" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.2.8 2.4h6c0-1.2.2-1.8.8-2.4A6 6 0 0 0 12 3z"/></svg><span class="t-name">Kitchen</span><span class="t-val">Off</span></button>
-                <button type="button" class="tile on" data-k="heat" data-on="21 degrees" data-off="17 degrees" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.5V5a2 2 0 1 0-4 0v9.500a4 4 0 1 0 4 0z"/><path d="M12 9v8"/></svg><span class="t-name">Thermostat</span><span class="t-val">21 degrees</span></button>
-                <button type="button" class="tile on" data-k="door" data-on="Locked" data-off="Unlocked" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3"/></svg><span class="t-name">Front door</span><span class="t-val">Locked</span></button>
-                <button type="button" class="tile" data-k="garage" data-on="Open" data-off="Closed" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.500 12 4l9 6.500V20H3z"/><path d="M7 20v-7h10v7M7 16.500h10"/></svg><span class="t-name">Garage</span><span class="t-val">Closed</span></button>
-                <button type="button" class="tile" data-k="coffee" data-on="On" data-off="Off" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M5.600 18.400l2.100-2.100M16.300 7.700l2.100-2.100"/><circle cx="12" cy="12" r="3.500"/></svg><span class="t-name">Coffee plug</span><span class="t-val">Off</span></button>
-              </div>
-              <p class="s-note" id="note" role="status">Tap a scene or a tile. Then unplug the internet and try again.</p>
-            </div>
+          <div class="devices">
+            <div class="d-tablet"><img id="shot-tablet" src="/img/tablet-home.webp" srcset="/img/tablet-home-900.webp 900w, /img/tablet-home.webp 1600w" sizes="(max-width: 1000px) 94vw, 600px" width="1600" height="1000" alt="The home screen on the EJG-OS wall tablet: weather, thermostat, lights, locks, scenes and pinned devices" fetchpriority="high"></div>
+            <div class="d-phone"><img id="shot-phone" src="/img/phone-home.webp" width="590" height="1279" alt="The home screen in the EJG-OS iPhone app"></div>
           </div>
-          <p class="caption">An example of the wall tablet. Not a live home.</p>
+          <div class="shot-picker" role="group" aria-label="Choose a screen to look at"><button type="button" data-k="home" aria-pressed="true">Home</button><button type="button" data-k="devices" aria-pressed="false">Devices</button><button type="button" data-k="cameras" aria-pressed="false">Cameras</button><button type="button" data-k="scenes" aria-pressed="false">Scenes</button><button type="button" data-k="skip" aria-pressed="false">Skip</button></div>
+          <p class="caption">The real wall tablet and iPhone app, shown with a made up home. The camera views are drawings.</p>
         </div>
       </div>
     </section>
@@ -338,27 +304,15 @@
       n.addEventListener('click', function (e) { if (e.target.tagName === 'A') open(false); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') open(false); });
 
-      // The example tablet. Nothing here talks to a real home.
-      var SCENES = {
-        morning: { say: 'Good morning: lights up, heat to 21, coffee on.', kitchen: 1, living: 1, heat: 1, door: 1, garage: 0, coffee: 1 },
-        movie: { say: 'Movie: living room off, kitchen off.', kitchen: 0, living: 0, heat: 1, door: 1, garage: 0, coffee: 0 },
-        away: { say: 'Away: everything off, doors locked, heat down to 17.', kitchen: 0, living: 0, heat: 0, door: 1, garage: 0, coffee: 0 },
-        sleep: { say: 'Sleep: lights off, front door locked, heat down to 17.', kitchen: 0, living: 0, heat: 0, door: 1, garage: 0, coffee: 0 }
-      };
-      var demo = document.getElementById('demo'), note = document.getElementById('note'), net = document.getElementById('net'), offline = false;
-      function set(t, on) { t.classList.toggle('on', !!on); t.setAttribute('aria-pressed', on ? 'true' : 'false'); t.querySelector('.t-val').textContent = on ? t.dataset.on : t.dataset.off; }
-      function say(m) { note.textContent = m + (offline ? ' The internet is unplugged, and it still worked.' : ''); }
-      function clear() { demo.querySelectorAll('#scenes button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); }
-      demo.querySelectorAll('.tile').forEach(function (t) {
-        t.addEventListener('click', function () { clear(); var on = !t.classList.contains('on'); set(t, on); say(t.querySelector('.t-name').textContent + ': ' + (on ? t.dataset.on : t.dataset.off) + '.'); });
-      });
-      demo.querySelectorAll('#scenes button').forEach(function (s) {
-        s.addEventListener('click', function () { clear(); s.setAttribute('aria-pressed', 'true'); var v = SCENES[s.dataset.s]; demo.querySelectorAll('.tile').forEach(function (t) { set(t, v[t.dataset.k]); }); say(v.say); });
-      });
-      net.addEventListener('click', function () {
-        offline = !offline; net.setAttribute('aria-pressed', offline ? 'true' : 'false');
-        net.querySelector('span').textContent = offline ? 'Plug it back in' : 'Unplug the internet';
-        note.textContent = offline ? 'The internet is unplugged. Try a tile: your home still works.' : 'Back online. Phone alerts and access from away work again.';
+      // The app pictures: a button swaps both screens.
+      var t = document.getElementById('shot-tablet'), p = document.getElementById('shot-phone');
+      document.querySelectorAll('.shot-picker button').forEach(function (x, i, all) {
+        x.addEventListener('click', function () {
+          var k = x.dataset.k, n = x.textContent.toLowerCase();
+          all.forEach(function (y) { y.setAttribute('aria-pressed', y === x ? 'true' : 'false'); });
+          t.srcset = '/img/tablet-' + k + '-900.webp 900w, /img/tablet-' + k + '.webp 1600w'; t.src = '/img/tablet-' + k + '.webp'; t.alt = 'The ' + n + ' screen on the EJG-OS wall tablet';
+          p.src = '/img/phone-' + k + '.webp'; p.alt = 'The ' + n + ' screen in the EJG-OS iPhone app';
+        });
       });
     })();
   </script>

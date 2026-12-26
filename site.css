@@ -129,3 +129,35 @@ footer { background: #0c0517; border-top: 1px solid rgba(178,140,240,0.16); padd
 }
 
 .warranty-card p, .warranty-callout p { line-height: 1.6; }
+
+/* App pictures: the wall tablet and the phone */
+.devices { position: relative; padding: 0 0 5% 0; }
+.d-tablet, .d-phone { background: #17101f; border: 1px solid #3a2a50; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+.d-tablet { padding: 1.6%; border-radius: 22px; width: 93%; }
+.d-tablet img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.d-phone { position: absolute; right: 0; bottom: 0; width: 23%; padding: 1%; border-radius: 22px; }
+.d-phone img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.devices.solo { padding: 0; max-width: 900px; margin: 0 auto; }
+.devices.solo .d-tablet { width: 100%; }
+.devices.small { max-width: 620px; }
+.devices.wide { max-width: 1000px; margin: 0 auto; }
+.shots { padding: 0 24px 64px; }
+.shots h2 { text-align: center; font-size: clamp(26px, 3.4vw, 34px); letter-spacing: -0.01em; color: #fff; margin-bottom: 28px; }
+.shot-row { list-style: none; max-width: 1100px; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.shot-row .d-phone { position: static; width: 100%; padding: 7px; border-radius: 30px; }
+.shot-row .d-phone img { border-radius: 24px; }
+.shot-row h3 { font-size: 18px; color: #fff; margin: 16px 0 3px; }
+.shot-row p { font-size: 15px; line-height: 1.5; color: var(--text-muted); }
+.caption { text-align: center; color: var(--text-muted); font-size: 14px; margin-top: 14px; }
+.shot-picker { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+.shot-picker button { background: rgba(138,53,224,0.2); border: 1px solid transparent; color: #fff; border-radius: 999px; min-height: 44px; padding: 8px 17px; font: inherit; font-size: 15px; cursor: pointer; }
+.shot-picker button[aria-pressed="true"] { background: #8a35e0; }
+.dash-client h3 { font-size: 19px; color: #fff; margin-bottom: 14px; }
+@media (max-width: 760px) {
+  .shots { padding: 0 20px 52px; }
+  .shot-row { grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+  .devices:not(.solo) { padding: 0; }
+  .devices:not(.solo) .d-tablet { width: 100%; }
+  .devices:not(.solo) .d-phone { position: static; width: 62%; margin: 18px auto 0; padding: 7px; border-radius: 34px; }
+  .devices:not(.solo) .d-phone img { border-radius: 27px; }
+}

@@ -1775,9 +1775,17 @@
 
         <hr class="summary-divider">
 
-        <div class="summary-total-label">Estimated Total</div>
+        <div class="summary-total-label">Estimated total before GST</div>
         <div class="summary-total" id="sum-total">$1,000</div>
-        <div class="summary-note">One-time install cost, before GST. Final quote confirmed after consultation.</div>
+        <div class="summary-line" style="margin-top:12px;">
+          <span class="summary-label">GST (5%)</span>
+          <span class="summary-value" id="sum-gst">$50.00</span>
+        </div>
+        <div class="summary-line">
+          <span class="summary-label">Total with GST</span>
+          <span class="summary-value" id="sum-with-gst">$1,050.00</span>
+        </div>
+        <div class="summary-note">One-time install cost. Final quote confirmed after consultation.</div>
 
         <div class="summary-line" id="sum-interest-line" style="display:none; margin-top:14px;">
           <span class="summary-label" id="sum-interest-label">Quoted after consultation</span>
@@ -2324,6 +2332,10 @@
 
       document.getElementById('sum-hardware').textContent = '$' + hardware.toLocaleString();
       document.getElementById('sum-total').textContent = '$' + (BASE_PRICE + hardware).toLocaleString();
+      const cents = n => '$' + n.toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const gst = Math.round((BASE_PRICE + hardware) * 5) / 100;
+      document.getElementById('sum-gst').textContent = cents(gst);
+      document.getElementById('sum-with-gst').textContent = cents(BASE_PRICE + hardware + gst);
 
       // Recurring plan shown separately — never folded into the total above.
       const supLine = document.getElementById('sum-support-line');
