@@ -100,11 +100,11 @@
     .screen { background: #0d0617; border-radius: 15px; padding: 20px; }
     .s-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .s-top strong { font-size: 19px; color: #fff; }
-    .net { display: inline-flex; align-items: center; gap: 9px; background: none; border: 1px solid var(--border); color: #fff; border-radius: 999px; padding: 7px 13px; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+    .net { display: inline-flex; align-items: center; gap: 9px; background: none; border: 1px solid var(--border); color: #fff; border-radius: 999px; padding: 7px 14px; min-height: 44px; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
     .net i { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; }
     .net[aria-pressed="true"] { border-color: #f5b642; } .net[aria-pressed="true"] i { background: #f5b642; }
     .scenes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 18px 0 12px; }
-    .scenes button { background: rgba(138,53,224,0.2); border: 1px solid transparent; color: #fff; border-radius: 9px; padding: 11px 4px; font: inherit; font-size: 14px; cursor: pointer; }
+    .scenes button { background: rgba(138,53,224,0.2); border: 1px solid transparent; color: #fff; border-radius: 9px; min-height: 44px; padding: 10px 4px; font: inherit; font-size: 14px; cursor: pointer; }
     .scenes button[aria-pressed="true"] { background: #8a35e0; }
     .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
     .tile { text-align: left; background: rgba(255,255,255,0.05); color: #cfc2e4; border: 1px solid transparent; border-radius: 12px; padding: 14px; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 112px; transition: background-color .2s; }
@@ -230,7 +230,7 @@
         <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3"/></svg><h3>Locks and garage</h3><p>Lock up from bed. Give a guest a code that works once or for a weekend.</p></li>
         <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="m15 11 6-3v8l-6-3"/></svg><h3>Wired cameras</h3><p>They record to a recorder in your house, with no cloud video subscription.</p></li>
         <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500s6 6.300 6 10.500a6 6 0 0 1-12 0c0-4.200 6-10.500 6-10.500z"/></svg><h3>Leaks, smoke and CO</h3><p>Sensors send an alert to you. There is no monitoring service behind them.</p></li>
-        <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></svg><h3>Hey Skip</h3><p>A voice assistant that lives on your hub. Nothing you say to it leaves the house.</p></li>
+        <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></svg><h3>Hey Skip</h3><p>A voice assistant that lives on your hub. Your voice never goes to a cloud speech or AI service.</p></li>
       </ul>
       <p class="more"><a class="textlink" href="/features">See every feature</a></p>
     </div></section>

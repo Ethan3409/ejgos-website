@@ -84,7 +84,8 @@ main { margin-top: 68px; }
 .btn-primary, .btn-gold, .btn-blue, form .btn[type="submit"] { background: #8a35e0; color: #fff; }
 .btn-primary:hover, .btn-gold:hover, .btn-blue:hover, form .btn[type="submit"]:hover { background: #7a28cc; transform: none; box-shadow: none; }
 .btn-outline, .btn-ghost { color: #fff; border: 1px solid rgba(205,168,255,0.5); }
-.qty-btn, .opt-qty .qty-btn { width: 40px; height: 40px; font-size: 20px; }
+.addon-singleton, .ns-btn, .nav-hamburger { min-height: 44px; min-width: 44px; }
+.qty-btn, .opt-qty .qty-btn { width: 44px; height: 44px; font-size: 20px; }
 .qty-val, .opt-qty .qty-val { min-width: 28px; font-size: 18px; }
 .drive-opt { font: inherit; color: inherit; text-align: left; }
 
