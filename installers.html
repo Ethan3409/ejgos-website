@@ -1035,7 +1035,9 @@
         <h2 class="section-title">Apply to the program</h2>
         <p class="section-sub">Fill out the form and we'll reach out within one business day with next steps and program details.</p>
 
-        <form class="contact-form" id="installerForm" method="post">
+        <form class="contact-form" id="installerForm" name="installer" method="post" data-netlify="true" netlify-honeypot="_honey">
+          <input type="hidden" name="form-name" value="installer">
+          <input type="hidden" name="subject" value="New installer application, EJG-OS">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="form-field">
@@ -1138,7 +1140,7 @@
     </div>
   </footer>
 
-  <script src="/forms.js?v=1"></script>
+  <script src="/forms.js?v=2"></script>
   <script>
     const hamburger = document.querySelector('.nav-hamburger');
     const navLinks = document.querySelector('.nav-links');

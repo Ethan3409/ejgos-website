@@ -696,7 +696,9 @@
         <h2 class="section-title">Let's Build Together</h2>
         <p class="section-sub" style="margin-bottom:48px;">Tell us about your project. We'll follow up within one business day with builder pricing and availability.</p>
 
-        <form class="contact-form" id="builderForm" method="post">
+        <form class="contact-form" id="builderForm" name="builder" method="post" data-netlify="true" netlify-honeypot="_honey">
+          <input type="hidden" name="form-name" value="builder">
+          <input type="hidden" name="subject" value="New builder enquiry, EJG-OS">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="form-field">
@@ -786,7 +788,7 @@
     </div>
   </footer>
 
-  <script src="/forms.js?v=1"></script>
+  <script src="/forms.js?v=2"></script>
   <script>
     const hamburger = document.querySelector('.nav-hamburger');
     const navLinks = document.querySelector('.nav-links');

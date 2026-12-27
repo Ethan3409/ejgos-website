@@ -693,7 +693,9 @@
         <div class="contact-form">
           <h2>Tell us about your home</h2>
           <p class="form-promise">Every enquiry is answered within one business day.</p>
-          <form id="contactForm" method="post">
+          <form id="contactForm" name="contact" method="post" data-netlify="true" netlify-honeypot="_honey">
+            <input type="hidden" name="form-name" value="contact">
+            <input type="hidden" name="subject" value="New contact form message, EJG-OS">
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="form-group">
               <label for="name">Full name *</label>
@@ -834,7 +836,7 @@
     </div>
   </footer>
 
-  <script src="/forms.js?v=1"></script>
+  <script src="/forms.js?v=2"></script>
   <script>
     const hamburger = document.querySelector('.nav-hamburger');
     const navLinks = document.querySelector('.nav-links');

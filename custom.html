@@ -1658,7 +1658,9 @@
             <div class="confirm-summary" id="confirmSummary">
             </div>
 
-            <form class="quote-form" id="quoteForm" method="post">
+            <form class="quote-form" id="quoteForm" name="quote" method="post" data-netlify="true" netlify-honeypot="_honey">
+              <input type="hidden" name="form-name" value="quote">
+              <input type="hidden" name="subject" value="New custom quote request, EJG-OS">
               <input type="hidden" name="configuration" id="qConfig" value="">
               <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
               <h3>Send Me This Quote</h3>
@@ -1825,7 +1827,7 @@
     </div>
   </footer>
 
-  <script src="/forms.js?v=1"></script>
+  <script src="/forms.js?v=2"></script>
   <script>
     // ─── Nav ───────────────────────────────────────────────────────────
     const hamburger = document.querySelector('.nav-hamburger');
