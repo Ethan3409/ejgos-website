@@ -834,6 +834,7 @@
     </div>
   </footer>
 
+  <script src="/forms.js?v=1"></script>
   <script>
     const hamburger = document.querySelector('.nav-hamburger');
     const navLinks = document.querySelector('.nav-links');
@@ -867,40 +868,12 @@
       try { wanted = new URLSearchParams(location.search).get('package') || ''; } catch (_) {}
       if (wanted && [...sel.options].some(o => o.value === wanted)) sel.value = wanted;
     })();
-    // FormSubmit.co — AJAX submission (no redirect)
-    document.getElementById('contactForm').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const form = e.target;
-      const btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-      const success = document.getElementById('successMessage');
-      success.classList.remove('show');
-      try {
-        const formData = new FormData(form);
-        const data = Object.fromEntries(formData.entries());
-        data._captcha = 'false';
-        data._subject = 'New contact form message, EJG-OS';
-        data._template = 'table';
-        const resp = await fetch('https://formsubmit.co/ajax/info@ejgos.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(data)
-        });
-        const result = await resp.json();
-        if (resp.ok && String(result.success) === 'true') {
-          form.reset();
-          success.classList.add('show');
-          // Re-set the text so screen readers announce it; it stays visible.
-          success.innerHTML = '<strong>Thank you!</strong> We\'ll be in touch within one business day.';
-        } else {
-          alert('Something went wrong. Please try again or email info@ejgos.com directly.');
-        }
-      } catch(err) {
-        alert('Network error. Please try again or email info@ejgos.com directly.');
-      }
-      btn.disabled = false;
-      btn.textContent = 'Request my free consultation';
+    // Sending, waiting and failure messages live in forms.js
+    if (window.ejgForm) ejgForm({
+      form: 'contactForm',
+      status: 'successMessage',
+      subject: 'New contact form message, EJG-OS',
+      done: 'Thank you! We\'ll be in touch within one business day.'
     });
   </script>
 </body>

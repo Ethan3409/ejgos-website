@@ -786,6 +786,7 @@
     </div>
   </footer>
 
+  <script src="/forms.js?v=1"></script>
   <script>
     const hamburger = document.querySelector('.nav-hamburger');
     const navLinks = document.querySelector('.nav-links');
@@ -800,38 +801,12 @@
     }
     document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('nav-open')));
 
-    document.getElementById('builderForm').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const form = e.target;
-      const btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-      const success = document.getElementById('builderSuccess');
-      success.style.display = 'none';
-      try {
-        const formData = new FormData(form);
-        const data = Object.fromEntries(formData.entries());
-        data._captcha = 'false';
-        data._subject = 'New builder enquiry, EJG-OS';
-        data._template = 'table';
-        const resp = await fetch('https://formsubmit.co/ajax/info@ejgos.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(data)
-        });
-        const result = await resp.json();
-        if (resp.ok && String(result.success) === 'true') {
-          form.reset();
-          success.style.display = 'block';
-          success.textContent = "Thank you! We'll be in touch within one business day.";
-        } else {
-          alert('Something went wrong. Please try again or email info@ejgos.com directly.');
-        }
-      } catch(err) {
-        alert('Network error. Please try again or email info@ejgos.com directly.');
-      }
-      btn.disabled = false;
-      btn.innerHTML = 'Send Builder Inquiry';
+    // Sending, waiting and failure messages live in forms.js
+    if (window.ejgForm) ejgForm({
+      form: 'builderForm',
+      status: 'builderSuccess',
+      subject: 'New builder enquiry, EJG-OS',
+      done: 'Thank you! We\'ll be in touch within one business day.'
     });
   </script>
 <script>if (Date.now() >= Date.UTC(2027, 3, 1, 6)) document.querySelectorAll('[data-after]').forEach(function (e) { e.textContent = e.getAttribute('data-after'); });</script>

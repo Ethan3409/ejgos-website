@@ -1825,6 +1825,7 @@
     </div>
   </footer>
 
+  <script src="/forms.js?v=1"></script>
   <script>
     // ─── Nav ───────────────────────────────────────────────────────────
     const hamburger = document.querySelector('.nav-hamburger');
@@ -2493,40 +2494,13 @@
       return txt;
     }
 
-    document.getElementById('quoteForm').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const form = e.target;
-      // Populate hidden config field
-      document.getElementById('qConfig').value = buildConfigText();
-      const btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-      const success = document.getElementById('quoteSuccess');
-      success.style.display = 'none';
-      try {
-        const formData = new FormData(form);
-        const data = Object.fromEntries(formData.entries());
-        data._captcha = 'false';
-        data._subject = 'New custom quote request, EJG-OS';
-        data._template = 'table';
-        const resp = await fetch('https://formsubmit.co/ajax/info@ejgos.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(data)
-        });
-        const result = await resp.json();
-        if (resp.ok && String(result.success) === 'true') {
-          form.reset();
-          success.style.display = 'block';
-          success.textContent = "Quote sent! We'll be in touch within one business day.";
-        } else {
-          alert('Something went wrong. Please try again or email info@ejgos.com directly.');
-        }
-      } catch(err) {
-        alert('Network error. Please try again or email info@ejgos.com directly.');
-      }
-      btn.disabled = false;
-      btn.innerHTML = 'Send My Custom Quote';
+    // Sending, waiting and failure messages live in forms.js
+    if (window.ejgForm) ejgForm({
+      form: 'quoteForm',
+      status: 'quoteSuccess',
+      subject: 'New custom quote request, EJG-OS',
+      done: 'Quote sent! We\'ll be in touch within one business day.',
+      before: () => { document.getElementById('qConfig').value = buildConfigText(); }
     });
 
     // Init
