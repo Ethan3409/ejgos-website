@@ -697,10 +697,14 @@
       margin: 0 auto;
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 980px) {
+      .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
       .pricing-card.featured {
         transform: scale(1);
       }
+    }
+    @media (max-width: 640px) {
+      .pricing-grid { grid-template-columns: 1fr !important; }
     }
 
     /* ===== MOBILE PHONE OPTIMIZATIONS ===== */

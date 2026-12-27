@@ -563,6 +563,7 @@
       padding: 32px 24px;
       position: sticky; top: 84px;
     }
+    @media (max-width: 900px) { .summary-panel { position: static; } }
     .summary-panel h3 {
       font-size: 16px; font-weight: 700; color: var(--text);
       margin-bottom: 24px; letter-spacing: 0.5px;
@@ -1679,7 +1680,7 @@
               <div class="form-field">
                 <label for="qPhone">Phone (optional)</label>
                 <input type="tel" name="phone" id="qPhone" placeholder="(403) 555-0100">
-                <small class="phone-note" style="display:block;margin-top:6px;font-size: 15px;line-height:1.5;color:#dccbf6;">We'll only call this number about your request. We won't text it unless you opt in on our <a href="/contact" style="color:inherit;text-decoration:underline;">contact page</a>.</small>
+                <small class="phone-note" style="display:block;margin-top:6px;font-size: 15px;line-height:1.5;color:#dccbf6;">We'll only call this number about your request.</small>
               </div>
               <div class="form-field">
                 <label for="qHomeType">Home Type</label>
