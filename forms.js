@@ -56,7 +56,16 @@
       body: JSON.stringify(body),
       signal: signal
     };
-    var resp = await fetch(ENDPOINT, request);
+    // keepalive lets the copy finish if the visitor closes the page after the
+    // thank you. Browsers that can't do it refuse at once, so send it plainly.
+    var began = Date.now();
+    var resp;
+    try {
+      resp = await fetch(ENDPOINT, Object.assign({ keepalive: true }, request));
+    } catch (err) {
+      if (signal.aborted || Date.now() - began > 2000) throw err;
+      resp = await fetch(ENDPOINT, request);
+    }
     var result = await resp.json();
     if (!resp.ok || String(result.success) !== 'true') throw new Error('not accepted');
   }
